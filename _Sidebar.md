@@ -9,7 +9,7 @@
 * Performance Summary
 
 ## QuagmiR algorithm
-* {QuagmiR GitHub](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki)
+* (QuagmiR GitHub](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki)
 
 ## About us
 * [RNA Biology Laboratory](https://ccr.cancer.gov/RNA-Biology-Laboratory)
