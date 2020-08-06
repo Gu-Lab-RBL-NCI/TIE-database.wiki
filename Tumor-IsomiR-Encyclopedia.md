@@ -2,7 +2,7 @@ MicroRNAs (miRNAs) function as master regulators of gene expression in many phys
 
 ### Database sections:
 * [[Browse isomiR Data|Browse-isomiR-Data]]
-* Run query
+* [[Run query|Run-query]]
 * Align files
 * IsomiRs annotated
 * 5’ isomiRs analysis
