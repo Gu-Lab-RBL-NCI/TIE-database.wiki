@@ -1,4 +1,3 @@
-## Log In
 _Log In via CILogon. Start by selecting your academic institution under the Identity Provider section._
 ![Log In](https://github.com/Gu-Lab-RBL-NCI/TIE-database/blob/master/pics/log-in-1.png)
 ***
