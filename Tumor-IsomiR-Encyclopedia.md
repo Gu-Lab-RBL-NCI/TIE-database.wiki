@@ -1,14 +1,14 @@
 MicroRNAs (miRNAs) function as master regulators of gene expression in many physiological and pathological conditions including cancer. Sequence variants or isoforms (isomiRs) can range between 40 to 60% of total miRNA counts, despite overwhelming abundance, their function continues to be debated. Recent studies demonstrate that certain isomiRs can regulate unique sets of target mRNAs by altering their seed sequence or stabilizing 3’ pairing, while others are decay intermediates indicating an active miRNA turnover. Given their short sequence and high heterogeneity, mapping isomiRs can be complex. Also, without adequate depth and data aggregation, low frequency events can be easily disregarded. To address these challenges we present the Tumor IsomiR Encyclopedia (TIE): a dynamic database of isomiRs from over 10,000 adult and pediatric tumor samples in The Cancer Genome Atlas (TCGA) and  The Therapeutically Applicable Research to Generate Effective Treatments (TARGET) projects. A key novelty of TIE is the ability to annotate heterogeneous isomiR sequences and aggregate the variants obtained across all samples and datasets. The database provides annotation of templated and non-templated nucleotides as well as other advanced analysis. All data can be downloaded as plain spreadsheets. TIE search engine and data are hosted at [https://isomir.ccr.cancer.gov/](https://isomir.ccr.cancer.gov/).
 
 ### Database sections:
-* [[Browse isomiR Data|Browse-isomiR-Data]]
+* [[Tumor IsomiR Encyclopedia|Tumor-IsomiR-Encyclopedia]]
 * [[Run query|Run-query]]
-* Align files
-* IsomiRs annotated
-* 5’ isomiRs analysis
-* Nucleotide composition by position
-* Dendrogram and Distance Matrix Files
-* Performance Summary
+* [[Align files|Align-files]]
+* [[IsomiRs annotated|IsomiRs-annotated]]
+* [[5’ isomiRs analysis|5’-isomiRs-analysis]]
+* [[Nucleotide composition by position|Nucleotide-composition-by-position]]
+* [[Dendrogram and Distance Matrix Files|Dendrogram-and-Distance-Matrix-Files]]
+* [[Performance Summary|Performance-Summary]]
 
 ### QuagmiR algorithm
 * [QuagmiR explained](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
