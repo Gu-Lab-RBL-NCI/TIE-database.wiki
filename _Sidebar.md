@@ -9,6 +9,7 @@
 * Performance Summary
 
 ## QuagmiR algorithm
+* [QuagmiR explained](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
 * [QuagmiR GitHub](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki)
 
 ## About us
