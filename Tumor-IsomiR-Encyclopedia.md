@@ -10,6 +10,10 @@ MicroRNAs (miRNAs) function as master regulators of gene expression in many phys
 * Dendrogram and Distance Matrix Files
 * Performance Summary
 
+### QuagmiR algorithm
+* [QuagmiR explained](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
+* [QuagmiR GitHub](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki)
+
 ### Citation:
 * [QuagmiR: A Cloud-based Application for IsomiR Big Data Analytics.](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty843/5123434)
 Bofill-De Ros X, Chen K, Chen S, Tesic N, Randjelovic D, Skundric N, Nesic S, Varjacic V, Williams EH, Malhotra R, Jiang M, Gu S. Bioinformatics. 2018 Oct 8. [doi: 10.1093/bioinformatics/bty843.](https://www.ncbi.nlm.nih.gov/pubmed/30295744)
