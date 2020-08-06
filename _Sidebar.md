@@ -1,5 +1,12 @@
 ## TIE Database
 * [[Tumor IsomiR Encyclopedia|Tumor-IsomiR-Encyclopedia]]
+* Run query
+* Align files
+* IsomiRs annotated
+* 5’ isomiRs analysis
+* Nucleotide composition by position
+* Dendrogram and Distance Matrix Files
+* Performance Summary
 
 ## About us
 * [RNA Biology Laboratory](https://ccr.cancer.gov/RNA-Biology-Laboratory)
