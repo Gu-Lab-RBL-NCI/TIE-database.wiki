@@ -9,4 +9,4 @@ A primary aim of the TIE database is to aggregate all miRNA isoforms detected in
 4. Align files - Samples within cancer type table
 ![section align files](https://github.com/Gu-Lab-RBL-NCI/TIE-database/blob/master/pics/align-4.png) 
 5. Align files - Sample type pie chart comparison within cancer type
-![section align files](https://github.com/Gu-Lab-RBL-NCI/TIE-database/blob/master/pics/align-5.png)
+![section align files](https://github.com/Gu-Lab-RBL-NCI/TIE-database/blob/master/pics/align%20-5.png)
