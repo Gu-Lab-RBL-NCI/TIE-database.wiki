@@ -1,0 +1,1 @@
+This section uses the previously reported data to group and classify tumoral samples and cancer types according to the distribution of their miRNA isoforms (isomiR profiles). Complete distance matrices for each dataset are provided, as well as a graphical visualization of the different cancer types in a dendrogram.
